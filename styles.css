@@ -278,3 +278,122 @@ footer{
     display: inline-block;
   }
 }
+/* ===== PRICE CARD ===== */
+
+/* ===== ЛЕВАЯ КОЛОНКА ===== */
+
+.left-column{
+    width:170px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:16px;
+}
+
+.photo{
+    width:150px;
+    border-radius:6px;
+}
+
+/* ===== PRICE ===== */
+
+.price{
+    margin:0;
+}
+
+.price-card{
+    width:160px;
+    background:#fff;
+    border:2px solid #d8c8a7;
+    border-radius:16px;
+    padding:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.price-card h3{
+    margin:0 0 12px;
+    text-align:center;
+    color:var(--accent);
+    font-size:18px;
+    font-weight:700;
+}
+
+.price-row{
+    display:block;
+    padding:8px 0;
+    border-bottom:1px solid #ececec;
+}
+
+.price-row:last-child{
+    border-bottom:none;
+}
+
+.price-row span{
+    display:block;
+    font-size:13px;
+    color:#555;
+    line-height:1.3;
+}
+
+.price-row strong{
+    display:block;
+    margin-top:4px;
+    font-size:20px;
+    color:#8b6b45;
+    font-weight:700;
+}
+
+.price-row.senior{
+    background:#f7f5ef;
+    border-radius:8px;
+    padding:8px;
+    margin:6px -4px;
+}
+
+.price-row.senior span{
+    color:#6e7249;
+    font-weight:600;
+}
+
+.price-row.senior strong{
+    color:#6e7249;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width:640px){
+
+    .left-column{
+        width:100%;
+        align-items:center;
+    }
+
+    .photo{
+        width:130px;
+    }
+
+    .price-card{
+        width:220px;
+        padding:16px;
+    }
+
+    .price-card h3{
+        font-size:20px;
+    }
+
+    .price-row{
+        text-align:center;
+    }
+
+    .price-row strong{
+        font-size:22px;
+    }
+}
+.pin-icon{
+    font-size:18px;
+}
+
+#address{
+    color:#6E7249;
+    font-weight:600;
+}
